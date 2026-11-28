@@ -1,0 +1,114 @@
+:root {
+  --ink: #1c1914;
+  --muted: #5b5348;
+  --paper: #f6f1e6;
+  --card: #fffdf8;
+  --line: #d8d0c0;
+  --gold: #8a6a1a;
+  --link: #6b4f12;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  line-height: 1.6;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header, main, footer {
+  width: min(720px, calc(100% - 2.5rem));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+header {
+  padding: 2.5rem 0 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.mark {
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--gold);
+  margin: 0 0 0.4rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 0.35rem;
+}
+
+.lede {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+main {
+  flex: 1;
+  padding: 1.75rem 0 3rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 1.35rem 1.4rem;
+}
+
+p { margin: 0 0 1rem; }
+p:last-child { margin-bottom: 0; }
+
+h2 {
+  font-size: 1.2rem;
+  margin: 1.75rem 0 0.55rem;
+  font-weight: 600;
+}
+
+ul {
+  margin: 0 0 1rem;
+  padding-left: 1.2rem;
+}
+
+li { margin: 0.25rem 0; }
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+a:hover { color: var(--ink); }
+
+nav {
+  margin-top: 1.4rem;
+}
+
+nav a {
+  margin-right: 1.25rem;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 1rem 0 2rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.updated {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}
